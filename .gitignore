@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Compiled binaries & TTS models
+*.exe
+*.dll
+*.onnx
+*.onnx.json
+
+# Media & generated state outputs
+*.mp3
+*.mp4
+*.mkv
+*.wav
+*.npy
+*.srt
+state/
+frames/
+output/
+scratch/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
